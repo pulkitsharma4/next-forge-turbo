@@ -1,31 +1,32 @@
-# ▲ / next-forge
+# Mini Event Manager – PyCray Assignment
 
-**Production-grade Turborepo template for Next.js apps.**
+A small **client-only** Event Manager inside the **Next-Forge Turbo** monorepo.
 
-<div>
-  <img src="https://img.shields.io/npm/dy/next-forge" alt="" />
-  <img src="https://img.shields.io/npm/v/next-forge" alt="" />
-  <img src="https://img.shields.io/github/license/vercel/next-forge" alt="" />
-</div>
+- **Route:** `/events`
+- **App location:** `apps/events-app`
+- **Stack:** Next.js (App Router) · TypeScript · TailwindCSS
+- **State:** `useState`
+- **Persistence (Bonus):** `localStorage`
+- **No database or API routes**
 
-## Overview
+---
 
-[next-forge](https://github.com/vercel/next-forge) is a [Next.js](https://nextjs.org/) project boilerplate for modern web application. It is designed to be a comprehensive starting point for new apps, providing a solid, opinionated foundation with a minimal amount of configuration.
+## Prerequisites
+- **Node.js**: v20+
+- **pnpm**: v10+ (install if needed: `npm install -g pnpm`)
 
-## Getting Started
+---
 
-Clone the repo using:
+## How to run
 
-```sh
-npx next-forge@latest init
+From the **repo root**:
+
+```bash
+pnpm install
+pnpm --filter events-app dev
 ```
 
-Then read the [docs](https://www.next-forge.com/docs) for more information.
+## Screenshots
 
-## Contributors
-
-<a href="https://github.com/vercel/next-forge/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=vercel/next-forge" />
-</a>
-
-Made with [contrib.rocks](https://contrib.rocks).
+![Events Page 1](apps/events-app/public/events-1.png)
+![Events Page 2](apps/events-app/public/events-2.png)
